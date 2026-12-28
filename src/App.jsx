@@ -1,6 +1,14 @@
 import Counter from './Counter';
 
-// Volvo, Volkswagen, Toyota, Mercedes-Benz och Ford
+// An array of common car makes
+const carMakes = [
+  'Volvo',
+  'Volkswagen',
+  'Toyota',
+  'Mercedes-Benz',
+  'Ford',
+  'Övriga'
+];
 
 // App is the main component in a React application
 // (by convention - it is loaded by main.jsx)
@@ -13,11 +21,9 @@ export default function App() {
   return <>
     <h1>Bilräknaren</h1>
     <p>För dig som är utskickad att räkna bilar av olika märken vid E6:an.</p>
-    <Counter carMake="Volvo" />
-    <Counter carMake="Volkswagen" />
-    <Counter carMake="Toyota" />
-    <Counter carMake="Mercedes-Benz" />
-    <Counter carMake="Ford" />
-    <Counter carMake="Övriga" />
+    {/* Use map to loop through a list/array in React */}
+    {carMakes.map((make, i) =>
+      <Counter key={i} carMake={make} />
+    )}
   </>;
 }

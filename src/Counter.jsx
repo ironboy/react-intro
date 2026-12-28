@@ -5,7 +5,7 @@ export default function Counter({ carMake }) {
   // Create a state variable - a counter
   const [counter, setCounter] = useState(0);
 
-  return <>
+  return <article className="counter">
     <h2>{carMake} {counter}</h2>
     {/* Use onClick to add a click event and
         in this case create an arrow function that
@@ -16,5 +16,5 @@ export default function Counter({ carMake }) {
     <button onClick={() => setCounter(counter + 1)}>
       +
     </button>
-  </>;
+  </article>;
 }
