@@ -16,6 +16,6 @@ export default function Counter({
     </button>
     <button onClick={() => setter({ ...counters, [carMake]: counter + 1 })}>
       +
-    </button>x
+    </button>
   </article>;
 }
