@@ -9,3 +9,18 @@ button {
   font-size: 120%;
   min-width: 50px;
 }
+
+.counter {
+  border-radius: 6px;
+  background-color: #ddd;
+  padding: 10px;
+  margin-bottom: 10px;
+
+  h2 {
+    margin: 0 0 10px 0;
+  }
+
+  &:nth-child(odd) {
+    background-color: #eee;
+  }
+}
