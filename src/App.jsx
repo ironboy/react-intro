@@ -19,7 +19,7 @@ export default function App() {
     {/* Use onClick to add a click event and
         in this case create an arrow function that
         runs when you click the button */}
-    <button onClick={() => setCounter(counter - 1)}>
+    <button onClick={() => counter > 0 && setCounter(counter - 1)}>
       -
     </button>
     <button onClick={() => setCounter(counter + 1)}>
