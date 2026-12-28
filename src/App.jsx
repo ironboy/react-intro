@@ -17,7 +17,7 @@ export default function App() {
     <p>We are learning React.</p>
     <h2>Counter: {counter}</h2>
     {/* Use onClick to add a click event and
-        in this case create arrow function that
+        in this case create an arrow function that
         runs when you click the button */}
     <button onClick={() => setCounter(counter - 1)}>
       -
